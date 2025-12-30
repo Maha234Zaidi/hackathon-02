@@ -1,0 +1,16 @@
+[project]
+name = "todo-cli"
+version = "0.1.0"
+description = "A console-based todo application"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+todo = "src.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
